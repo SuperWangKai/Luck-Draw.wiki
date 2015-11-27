@@ -10,6 +10,7 @@ Pillow can be instal by using
 #Run
 You can paste your candidates text into LIST.txt and every line will be a candidate.
 
-Press gear icon of the program to open the setting window and you can customize the program as you want
+Press gear icon of the program to open the setting window and you can customize the program as you want.
 
 #Screenshot
+![](https://github.com/SuperWangKai/Luck-Draw/blob/master/screenshot.png)
